@@ -1,6 +1,18 @@
 name: Tests
 
-on: [push, pull_request]
+on:
+  push:
+    paths:
+      - "mod/Data/Scripts/**"
+      - "test/**"
+      - ".busted"
+      - ".github/workflows/tests.yml"
+  pull_request:
+    paths:
+      - "mod/Data/Scripts/**"
+      - "test/**"
+      - ".busted"
+      - ".github/workflows/tests.yml"
 
 permissions:
   contents: read
