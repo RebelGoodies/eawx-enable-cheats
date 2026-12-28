@@ -2,11 +2,11 @@
 
 <img src="mod/Splash.png" alt="Splash" width="128" style="float: right; margin-left: 1em; margin-bottom: 1em;">
 
-# eawx-enable-cheats
+# EaWX: Enable Cheats
 
 Enable built-in cheats for any EaWX mod, available in the *advanced options* tab.
 
-## Cheat Options
+## Cheat options
 
 To be clear, all these cheats are already in the EaWX mods (hidden by default).
 This convenience plugin instantiates the appropriate options handler, instead of having to manually edit the file.
@@ -26,12 +26,12 @@ This convenience plugin instantiates the appropriate options handler, instead of
 
 **Note:** The `Government` option is not available in FotR 1.5.
 
-### Additional Features/Fixes
+### Additional features/fixes
 
 - Only edits `options-handler/init.lua` as entry point. (Never edits `OptionsHandler.lua`)
 - After completing a space station, new ship options appear without needing to switch construction tabs. (Patched `CategoryFilter.lua`)
 
-## Supported Mods
+## Supported mods
 
 - [Thrawn's Revenge](https://steamcommunity.com/sharedfiles/filedetails/?id=1125571106)
   **3.5**
@@ -60,17 +60,17 @@ busted
 
 See [docs/testing.md](docs/testing.md) for more details.
 
-# License
+## License
 
 All **original code** authored in this project is available under the [MIT License](LICENSE).
 
 This repository depends on files derived from **EaWX mods**.
 See [ASSETS.md](ASSETS.md) for details on third-party content and asset usage.
 
-### Workshop Content
+### Workshop content
 
 The `mod/` directory contains the files uploaded to the Steam Workshop.
 
-# Credits
+### Credits
 
 Thanks to the EaWX team for creating and maintaining the EaWX mods.
