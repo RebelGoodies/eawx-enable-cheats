@@ -1,0 +1,9 @@
+{
+  "name": "EaWX: Enable Cheats for Fall of the Republic",
+  "dependencies": [
+    {
+      "modtype": 1,
+      "identifier": "1976399102"
+    }
+  ]
+}

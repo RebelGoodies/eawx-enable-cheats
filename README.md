@@ -40,6 +40,14 @@ This convenience plugin instantiates the appropriate options handler, instead of
 - [Revan's Revenge](https://steamcommunity.com/sharedfiles/filedetails/?id=3417277973)
   **0.5**
 
+### Modinfo
+
+[`mod/modinfo.json`](mod/modinfo.json) stores shared metadata for launchers that support the
+[Alamo Engine Tools `eaw.modinfo` v4.0.0 specification](https://github.com/AlamoEngine-Tools/eaw.modinfo/blob/4.0.0/README.md).
+
+Each `*-modinfo.json` variant has its own display name and one required base mod.
+They inherit the version and Workshop metadata from the main manifest.
+
 ## Testing
 
 Tests use Lua 5.1, [Busted](https://olivinelabs.com/busted/), and

@@ -1,0 +1,13 @@
+{
+  "name": "EaWX: Enable Cheats",
+  "summary": "Enables built-in cheats in the Advanced Options tab for Thrawn's Revenge, Fall of the Republic, or Revan's Revenge.",
+  "version": "0.5.1",
+  "steamdata": {
+    "publishedfileid": "3661482670",
+    "contentfolder": ".",
+    "visibility": 0,
+    "title": "EaWX: Enable Cheats",
+    "tags": ["Single Player", "Campaign", "FOC", "EaWX", "Submod"],
+    "previewfile": "Splash.png"
+  }
+}

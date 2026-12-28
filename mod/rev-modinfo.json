@@ -1,0 +1,9 @@
+{
+  "name": "EaWX: Enable Cheats for Revan's Revenge",
+  "dependencies": [
+    {
+      "modtype": 1,
+      "identifier": "3417277973"
+    }
+  ]
+}

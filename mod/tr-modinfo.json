@@ -1,0 +1,9 @@
+{
+  "name": "EaWX: Enable Cheats for Thrawn's Revenge",
+  "dependencies": [
+    {
+      "modtype": 1,
+      "identifier": "1125571106"
+    }
+  ]
+}
